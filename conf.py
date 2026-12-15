@@ -43,7 +43,11 @@ sys.path.append(os.path.abspath("."))
 extensions = [
     'directives',
     'myst_parser',  # for markdown support (CHANGELOG)
+    'sphinxext.opengraph',
 ]
+
+ogp_site_url = 'https://gitfourchette.org'
+ogp_image = '_static/gitfourchette-opengraph.png'
 
 rst_prolog = """
 .. include:: /snippets/prolog.rst
@@ -51,9 +55,6 @@ rst_prolog = """
 
 for k, v in html_context.items():
     rst_prolog += f".. |{k}| replace:: {v}\n"
-
-#ogp_site_url = 'https://gitfourchette.org'
-#ogp_image = '_static/ogp_image.png'
 
 # -----------------------------------------------------------------------------
 # html
