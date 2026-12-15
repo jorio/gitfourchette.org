@@ -1,4 +1,5 @@
-:og:description: The comfortable Git UI for Linux. Powerful tools to stage code, create commits, and manage branches. Snappy and intuitive Qt UI designed to fit in snugly with KDE Plasma.
+:og:title: GitFourchette
+:og:description: The comfortable Git UI for Linux
 .. copyimage:: /assets/screens/packshotlight.png
 .. copyimage:: /assets/screens/packshotdark.png
 .. copyimage:: /assets/flathub.svg
